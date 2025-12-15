@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GHOMBY Dior Olsen - Développeur Full Stack</title>
+    <meta name="description" content="Portfolio de GHOMBY Dior Olsen, Développeur Web Full Stack. Création d'applications web modernes et performantes.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <!-- En-tête -->
+    <header>
+        <nav>
+            <a href="#" class="logo animate-fadeInUp">Mr<span class="text-primary">.</span>Dior Olsen</a>
+            <div class="nav-links">
+                <a href="#accueil" class="animate-fadeInUp delay-100">Accueil</a>
+                <a href="#competences" class="animate-fadeInUp delay-150">Compétences</a>
+                <a href="#projets" class="animate-fadeInUp delay-200">Projets</a>
+                <a href="contact.html" class="animate-fadeInUp delay-250">Contact</a>
+                <a href="cv/Mon_CV.pdf" download class="btn btn-cv animate-fadeInUp delay-300" style="padding: 0.5rem 1.25rem; font-size: 0.9rem; margin-left: 1rem;">
+                    <i class="fas fa-file-pdf"></i> CV
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Section Héro -->
+    <section id="accueil" class="hero">
+        <div class="hero-content">
+            <div class="hero-text animate-fadeInUp">
+                <h1>Bonjour, je suis <span>GHOMBY Dior Olsen</span></h1>
+                <h2 class="text-primary mb-4">Développeur Full Stack</h2>
+                <p class="mb-8">
+                    Je conçois et développe des applications web modernes et performantes. 
+                    Passionné par la création d'expériences numériques intuitives et élégantes.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projets" class="btn" style="flex: 1 0 auto; min-width: 150px; text-align: center;">Voir mes projets</a>
+                    <a href="#contact" class="btn btn-outline" style="flex: 1 0 auto; min-width: 150px; text-align: center;">Me contacter</a>
+                </div>
+            </div>
+            <div class="hero-image animate-fadeInUp delay-100">
+                <img src="images/dior.jpg" alt="Dior Olsen - Développeur Full Stack">
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Compétences -->
+    <section id="competences" class="skills">
+        <h2 class="section-title animate-fadeInUp">Mes Compétences</h2>
+        <div class="skills-grid">
+            <div class="skill-card animate-fadeInUp delay-100">
+                <div class="skill-icon">
+                    <i class="fab fa-html5"></i>
+                </div>
+                <h3>Frontend</h3>
+                <p>HTML5, CSS3, JavaScript, React, Tailwind CSS</p>
+            </div>
+            <div class="skill-card animate-fadeInUp delay-150">
+                <div class="skill-icon">
+                    <i class="fas fa-server"></i>
+                </div>
+                <h3>Backend</h3>
+                <p>Node.js, Express, Python, PHP</p>
+            </div>
+            <div class="skill-card animate-fadeInUp delay-200">
+                <div class="skill-icon">
+                    <i class="fas fa-database"></i>
+                </div>
+                <h3>Bases de données</h3>
+                <p>MongoDB, MySQL, PostgreSQL</p>
+            </div>
+            <div class="skill-card animate-fadeInUp delay-250">
+                <div class="skill-icon">
+                    <i class="fas fa-tools"></i>
+                </div>
+                <h3>Outils</h3>
+                <p>Git, Android studio, VS Code, Figma, IA</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Projets -->
+    <section id="projets" class="projects">
+        <div class="container">
+            <h2 class="section-title animate-fadeInUp">Mon Projet Récents</h2>
+            <p class="text-center max-w-3xl mx-auto mb-12 text-lg text-gray-600">
+                Découvrez mon projet phare qui vise à lutter contre le gaspillage alimentaire au Gabon.
+            </p>
+            <div class="projects-grid" style="justify-content: center;">
+                <!-- Projet FoodSave -->
+                <article class="project-card animate-fadeInUp" style="max-width: 900px; margin: 0 auto; padding: 2rem;">
+                    <h3 style="font-size: 2.2rem; margin-bottom: 1rem; text-align: center;">FoodSave</h3>
+                    <div class="project-highlight">
+                        <div class="project-highlight-image">
+                            <img src="images/foodsave.png" alt="Projet FoodSave">
+                        </div>
+                        <div class="project-highlight-action">
+                            <a href="projets.html" class="btn btn-outline">Découvrire plus en details mes projets</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="contact bg-gray-50">
+        <div class="container">
+            <h2 class="section-title animate-fadeInUp">Travaillons ensemble</h2>
+            <p class="text-center max-w-2xl mx-auto mb-12 text-lg text-gray-600">
+                Vous avez un projet en tête ou souhaitez discuter d'une opportunité de collaboration ?
+                N'hésitez pas à me contacter, je serai ravi d'échanger avec vous.
+            </p>
+            <div class="text-center">
+                <a href="contact.html" class="btn btn-lg">Me contacter</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pied de page -->
+    <footer>
+        <div class="footer-content">
+            <a href="#" class="logo text-2xl">Mr<span class="text-blue-400">.</span>Dior Olsen</a>
+            <p>Développeur Full Stack passionné par la création d'expériences numériques exceptionnelles.</p>
+            <div class="social-links">
+                <a href="https://github.com/Ghomby" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+            <p class="text-sm text-gray-400 mt-4"> 2025 GHOMBY Dior Olsen. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Animation au défilement
+        document.addEventListener('DOMContentLoaded', () => {
+            const animateElements = document.querySelectorAll('.animate-fadeInUp');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            animateElements.forEach(element => {
+                element.style.opacity = '0';
+                element.style.transform = 'translateY(20px)';
+                element.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out';
+                observer.observe(element);
+            });
+        });
+    </script>
+</body>
+</html>
